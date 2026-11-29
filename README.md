@@ -1,3 +1,3 @@
-> The Way To Get Started Is To Quit Talking And Begin Doing.
+> There are forces in life working for you and against you. One must distinguish the beneficial forces from the malevolent ones and choose correctly between them.
 
-**Walt Disney**
+**Abdul Kalam**
