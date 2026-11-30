@@ -1,3 +1,3 @@
-> There are forces in life working for you and against you. One must distinguish the beneficial forces from the malevolent ones and choose correctly between them.
+> He who fears to weep, should learn to be kind to those who weep.
 
-**Abdul Kalam**
+**Abu Bakr (R.A)**
