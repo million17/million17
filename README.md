@@ -1,3 +1,3 @@
-> He who fears to weep, should learn to be kind to those who weep.
+> I am grateful for all my victories, but I am especially grateful for my losses, because they only made me work harder.
 
-**Abu Bakr (R.A)**
+**Muhammad Ali**
