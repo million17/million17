@@ -1,3 +1,3 @@
-> Your worst enemy is hiding within yourself, and that enemy is your nafs or false ego.
+> I don't always know what I'm talking about, but I know I'm right.
 
-**Rumi**
+**Muhammad Ali**
