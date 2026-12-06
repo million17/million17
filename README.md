@@ -1,3 +1,3 @@
-> I don't always know what I'm talking about, but I know I'm right.
+> When you seek advice, do not withhold any facts from the person whose advice you seek.
 
-**Muhammad Ali**
+**Abu Bakr (R.A)**
