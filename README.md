@@ -1,3 +1,3 @@
-> When you seek advice, do not withhold any facts from the person whose advice you seek.
+> A Nation That Continues Year After Year To Spend More Money On Military Defense Than On Programs Of Social Uplift Is Approaching Spiritual Doom.
 
-**Abu Bakr (R.A)**
+**Martin Luther King  Jr.**
