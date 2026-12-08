@@ -1,3 +1,3 @@
-> A Nation That Continues Year After Year To Spend More Money On Military Defense Than On Programs Of Social Uplift Is Approaching Spiritual Doom.
+> All My Life I'Ve Looked At Words As Though I Were Seeing Them For The First Time.
 
-**Martin Luther King  Jr.**
+**Ernest Hemingway**
