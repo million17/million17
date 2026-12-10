@@ -1,3 +1,3 @@
-> Friendship Is A Single Soul Dwelling In Two Bodies.
+> Greed is permanent slavery.
 
-**Aristotle**
+**Ali ibn Abi Talib (R.A)**
