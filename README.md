@@ -1,3 +1,3 @@
-> Greed is permanent slavery.
+> Avoidance of sin is lighter than the pain of remorse.
 
-**Ali ibn Abi Talib (R.A)**
+**Umar ibn Al-Khattāb (R.A)**
