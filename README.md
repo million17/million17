@@ -1,3 +1,3 @@
-> Avoidance of sin is lighter than the pain of remorse.
+> A Riot Is At Bottom The Language Of The Unheard.
 
-**Umar ibn Al-Khattāb (R.A)**
+**Martin Luther King, Jr.**
