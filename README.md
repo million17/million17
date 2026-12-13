@@ -1,3 +1,3 @@
-> A Riot Is At Bottom The Language Of The Unheard.
+> Light up the fire of love inside and blaze the thoughts away.
 
-**Martin Luther King, Jr.**
+**Rumi**
