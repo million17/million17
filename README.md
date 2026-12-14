@@ -1,3 +1,3 @@
-> Light up the fire of love inside and blaze the thoughts away.
+> Lead such a life, that, when you die, the people may mourn you, and while you are alive they long for your company.
 
-**Rumi**
+**Ali ibn Abi Talib (R.A)**
