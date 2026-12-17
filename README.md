@@ -1,3 +1,3 @@
-> We should remember that there are nations which meet more than 30 to 60% of their power requirements through the nuclear power system.
+> We Are What We Believe We Are.
 
-**Abdul Kalam**
+**C. S. Lewis**
