@@ -1,3 +1,3 @@
-> We Are What We Believe We Are.
+> Morality Is The Herd-Instinct In The Individual.
 
-**C. S. Lewis**
+**Friedrich Nietzsche**
