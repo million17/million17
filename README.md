@@ -1,3 +1,3 @@
-> Morality Is The Herd-Instinct In The Individual.
+> If Allah wants for a people ill, he gives them debates and takes away from them actions.
 
-**Friedrich Nietzsche**
+**Umar ibn Al-Khattāb (R.A)**
