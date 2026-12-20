@@ -1,3 +1,3 @@
-> If Allah wants for a people ill, he gives them debates and takes away from them actions.
+> I Say That The Most Liberating Thing About Beauty Is Realizing That You Are The Beholder.
 
-**Umar ibn Al-Khattāb (R.A)**
+**Salma Hayek**
