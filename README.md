@@ -1,3 +1,3 @@
-> I Say That The Most Liberating Thing About Beauty Is Realizing That You Are The Beholder.
+> Things May Come To Those Who Wait, But Only The Things Left By Those Who Hustle.
 
-**Salma Hayek**
+**Abraham Lincoln**
