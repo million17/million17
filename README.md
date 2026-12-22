@@ -1,3 +1,3 @@
-> Things May Come To Those Who Wait, But Only The Things Left By Those Who Hustle.
+> Success is not achieved by winning all the time. Real success comes when we rise after we fall.
 
-**Abraham Lincoln**
+**Muhammad Ali**
