@@ -1,3 +1,3 @@
-> People Do Not Lack Strength; They Lack Will.
+> Don't get lost in your pain, know that one day your pain will become your cure.
 
-**Victor Hugo**
+**Rumi**
