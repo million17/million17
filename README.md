@@ -1,3 +1,3 @@
-> Don't get lost in your pain, know that one day your pain will become your cure.
+> We should remember that there are nations which meet more than 30 to 60% of their power requirements through the nuclear power system.
 
-**Rumi**
+**Abdul Kalam**
