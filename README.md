@@ -1,3 +1,3 @@
-> We should remember that there are nations which meet more than 30 to 60% of their power requirements through the nuclear power system.
+> Time Stays Long Enough For Anyone Who Will Use It.
 
-**Abdul Kalam**
+**Leonardo Da Vinci**
