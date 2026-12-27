@@ -1,3 +1,3 @@
-> Time Stays Long Enough For Anyone Who Will Use It.
+> The angel is free because of his knowledge, the beast because of his ignorance. Between the two remains the son of man to struggle.
 
-**Leonardo Da Vinci**
+**Rumi**
