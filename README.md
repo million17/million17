@@ -1,3 +1,3 @@
-> The angel is free because of his knowledge, the beast because of his ignorance. Between the two remains the son of man to struggle.
+> My view is that at a younger age your optimism is more and you have more imagination etc. You have less bias.
 
-**Rumi**
+**Abdul Kalam**
