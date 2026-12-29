@@ -1,3 +1,3 @@
-> My view is that at a younger age your optimism is more and you have more imagination etc. You have less bias.
+> I Myself Prefer My New Zealand Eggs For Breakfast.
 
-**Abdul Kalam**
+**Elizabeth II**
