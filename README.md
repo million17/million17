@@ -1,3 +1,3 @@
-> I Myself Prefer My New Zealand Eggs For Breakfast.
+> Play The Game For More Than You Can Afford To Lose... Only Then Will You Learn The Game.
 
-**Elizabeth II**
+**Winston Churchill**
