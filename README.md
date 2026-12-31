@@ -1,3 +1,3 @@
-> Play The Game For More Than You Can Afford To Lose... Only Then Will You Learn The Game.
+> No One Changes The World Who Isn'T Obsessed.
 
-**Winston Churchill**
+**Billie Jean King**
