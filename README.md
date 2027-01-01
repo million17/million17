@@ -1,3 +1,3 @@
-> No One Changes The World Who Isn'T Obsessed.
+> All your anxiety is because of your desire for harmony. Seek disharmony, then you will gain peace.
 
-**Billie Jean King**
+**Rumi**
