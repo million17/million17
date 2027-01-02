@@ -1,3 +1,3 @@
-> All your anxiety is because of your desire for harmony. Seek disharmony, then you will gain peace.
+> Luxury Must Be Comfortable, Otherwise It Is Not Luxury.
 
-**Rumi**
+**Coco Chanel**
